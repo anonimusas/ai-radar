@@ -1,7 +1,7 @@
 Fetching feeds...
   ok  TechCrunch AI       20 items
   ok  Hugging Face        15 items
-  ok  GitHub Trending     12 items
+  ok  GitHub Trending     15 items
   ok  Habr AI             20 items
   ok  OpenAI              15 items
   ok  Google AI           15 items
@@ -11,13 +11,13 @@ Fetching feeds...
   ok  Simon Willison      15 items
   ok  Mistral AI          12 items
   ok  arXiv cs.AI         12 items
-  ERR r/LocalLLaMA       HTTPError: HTTP Error 429: Too Many Requests
-  ok  Hacker News AI      15 items
+  ERR r/LocalLLaMA       HTTPError: HTTP Error 404: Not Found
+  ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               9 items
+  ok  Провод               8 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
   ok  GPT News             6 items
@@ -28,14 +28,14 @@ Fetching feeds...
   ok  gonzo-обзоры ML      4 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
-  ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
+  ERR r/ClaudeAI         HTTPError: HTTP Error 404: Not Found
   ERR r/OpenAI           HTTPError: HTTP Error 429: Too Many Requests
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 322 материалов (свежих 322)
+Итого: 312 материалов (свежих 312)
 Перевод на русский...
-  перевод: 152 новых строк
+  перевод: 158 новых строк
   перевод: HTTPError: HTTP Error 429: Too Many Requests
   перевод: HTTPError: HTTP Error 429: Too Many Requests
   перевод: HTTPError: HTTP Error 429: Too Many Requests
@@ -46,11 +46,11 @@ Fetching feeds...
   перевод: HTTPError: HTTP Error 429: Too Many Requests
   перевод: HTTPError: HTTP Error 429: Too Many Requests
   перевод: Google не отвечает, остальное переведётся в следующий запуск
-  перевод: 152 строк через запасную LLM
+  перевод: 158 строк через запасную LLM
   перевод (LLM): HTTPError: HTTP Error 404: Not Found
   перевод (LLM): HTTPError: HTTP Error 404: Not Found
   перевод (LLM): HTTPError: HTTP Error 404: Not Found
-  перевод: готово 47/152
+  перевод: готово 50/158
 Сводка (русская)...
-  digest ok: бесплатная LLM · Pollinations (ru=0.95)
+  digest ok: бесплатная LLM · Pollinations (ru=0.79)
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
