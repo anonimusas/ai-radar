@@ -1,7 +1,7 @@
 Fetching feeds...
   ok  TechCrunch AI       20 items
   ok  Hugging Face        15 items
-  ok  GitHub Trending     11 items
+  ok  GitHub Trending     12 items
   ok  Habr AI             20 items
   ok  OpenAI              15 items
   ok  Google AI           15 items
@@ -12,31 +12,31 @@ Fetching feeds...
   ok  Mistral AI          12 items
   ok  arXiv cs.AI         12 items
   ERR r/LocalLLaMA       HTTPError: HTTP Error 429: Too Many Requests
-  ok  Hacker News AI      15 items
+  ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               3 items
+  ok  Провод               4 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
-  ok  GPT News            13 items
+  ok  GPT News            14 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
-  ok  Data Secrets        14 items
+  ok  Data Secrets        15 items
   ok  Denis Sexy IT       12 items
   ok  gonzo-обзоры ML      5 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
   ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
-  ERR r/OpenAI           HTTPError: HTTP Error 429: Too Many Requests
+  ERR r/OpenAI           HTTPError: HTTP Error 404: Not Found
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 323 материалов (свежих 323)
+Итого: 311 материалов (свежих 311)
 Перевод на русский...
-  перевод: 232 новых строк
-  перевод: готово 232/232
+  перевод: 102 новых строк
+  перевод: готово 102/102
 Сводка (русская)...
   pollinations: HTTPError: HTTP Error 400: Bad Request
   pollinations: HTTPError: HTTP Error 400: Bad Request
