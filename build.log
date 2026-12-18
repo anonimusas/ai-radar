@@ -12,12 +12,12 @@ Fetching feeds...
   ok  Mistral AI          12 items
   ok  arXiv cs.AI         12 items
   ERR r/LocalLLaMA       HTTPError: HTTP Error 429: Too Many Requests
-  ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
+  ok  Hacker News AI      15 items
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               7 items
+  ok  Провод               8 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
   ok  GPT News            13 items
@@ -33,10 +33,10 @@ Fetching feeds...
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 307 материалов (свежих 307)
+Итого: 322 материалов (свежих 322)
 Перевод на русский...
-  перевод: 41 новых строк
-  перевод: готово 41/41
+  перевод: 40 новых строк
+  перевод: готово 40/40
 Сводка (русская)...
   pollinations: HTTPError: HTTP Error 400: Bad Request
   pollinations: HTTPError: HTTP Error 400: Bad Request
