@@ -17,10 +17,10 @@ Fetching feeds...
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               5 items
+  ok  Провод               7 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
-  ok  GPT News            14 items
+  ok  GPT News            13 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
   ok  Data Secrets        15 items
@@ -28,15 +28,15 @@ Fetching feeds...
   ok  gonzo-обзоры ML      4 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
-  ERR r/ClaudeAI         HTTPError: HTTP Error 404: Not Found
+  ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
   ERR r/OpenAI           HTTPError: HTTP Error 429: Too Many Requests
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 304 материалов (свежих 304)
+Итого: 307 материалов (свежих 307)
 Перевод на русский...
-  перевод: 56 новых строк
-  перевод: готово 56/56
+  перевод: 41 новых строк
+  перевод: готово 41/41
 Сводка (русская)...
   pollinations: HTTPError: HTTP Error 400: Bad Request
   pollinations: HTTPError: HTTP Error 400: Bad Request
