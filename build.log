@@ -1,7 +1,7 @@
 Fetching feeds...
   ok  TechCrunch AI       20 items
   ok  Hugging Face        15 items
-  ok  GitHub Trending     13 items
+  ok  GitHub Trending     14 items
   ok  Habr AI             20 items
   ok  OpenAI              15 items
   ok  Google AI           15 items
@@ -17,7 +17,7 @@ Fetching feeds...
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               6 items
+  ok  Провод               5 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
   ok  GPT News            12 items
@@ -35,8 +35,8 @@ Fetching feeds...
   ok  ComfyUI релизы       4 items
 Итого: 311 материалов (свежих 311)
 Перевод на русский...
-  перевод: 80 новых строк
-  перевод: готово 80/80
+  перевод: 28 новых строк
+  перевод: готово 28/28
 Сводка (русская)...
   pollinations: HTTPError: HTTP Error 400: Bad Request
   pollinations: HTTPError: HTTP Error 400: Bad Request
