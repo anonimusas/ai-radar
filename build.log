@@ -11,16 +11,16 @@ Fetching feeds...
   ok  Simon Willison      15 items
   ok  Mistral AI          12 items
   ok  arXiv cs.AI         12 items
-  ERR r/LocalLLaMA       HTTPError: HTTP Error 429: Too Many Requests
+  ERR r/LocalLLaMA       HTTPError: HTTP Error 404: Not Found
   ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               5 items
+  ok  Провод              14 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
-  ok  GPT News            13 items
+  ok  GPT News            12 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
   ok  Data Secrets        15 items
@@ -33,13 +33,30 @@ Fetching feeds...
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 309 материалов (свежих 309)
+Итого: 317 материалов (свежих 317)
 Перевод на русский...
-  перевод: 38 новых строк
-  перевод: готово 38/38
+  перевод: 71 новых строк
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: HTTPError: HTTP Error 429: Too Many Requests
+  перевод: Google не отвечает, остальное переведётся в следующий запуск
+  перевод: 71 строк через запасную LLM
+  перевод (LLM): HTTPError: HTTP Error 400: Bad Request
+  перевод (LLM): HTTPError: HTTP Error 404: Not Found
+  перевод (LLM): HTTPError: HTTP Error 400: Bad Request
+  перевод (LLM): HTTPError: HTTP Error 404: Not Found
+  перевод (LLM): HTTPError: HTTP Error 400: Bad Request
+  перевод (LLM): HTTPError: HTTP Error 404: Not Found
+  перевод: готово 0/71
 Сводка (русская)...
-  pollinations: HTTPError: HTTP Error 404: Not Found
-  pollinations: HTTPError: HTTP Error 404: Not Found
+  pollinations: HTTPError: HTTP Error 400: Bad Request
+  pollinations: HTTPError: HTTP Error 400: Bad Request
   pollinations: HTTPError: HTTP Error 400: Bad Request
   digest: fallback
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
