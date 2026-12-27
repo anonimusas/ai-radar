@@ -17,26 +17,26 @@ Fetching feeds...
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               8 items
+  ok  Провод               7 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
   ok  GPT News             7 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
   ok  Data Secrets        11 items
-  ok  Denis Sexy IT        9 items
+  ok  Denis Sexy IT       10 items
   ok  gonzo-обзоры ML      5 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
-  ERR r/ClaudeAI         HTTPError: HTTP Error 404: Not Found
+  ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
   ERR r/OpenAI           HTTPError: HTTP Error 429: Too Many Requests
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 289 материалов (свежих 289)
+Итого: 290 материалов (свежих 290)
 Перевод на русский...
-  перевод: 31 новых строк
-  перевод: готово 31/31
+  перевод: 22 новых строк
+  перевод: готово 22/22
 Сводка (русская)...
-  digest ok: бесплатная LLM · Pollinations (ru=0.89)
+  digest ok: бесплатная LLM · Pollinations (ru=0.94)
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
