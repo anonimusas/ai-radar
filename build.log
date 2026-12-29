@@ -17,37 +17,26 @@ Fetching feeds...
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               7 items
+  ok  Провод               4 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
-  ok  GPT News            10 items
+  ok  GPT News            11 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
   ok  Data Secrets        13 items
   ok  Denis Sexy IT       10 items
-  ok  gonzo-обзоры ML      0 items
+  ok  gonzo-обзоры ML      8 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
-  ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
+  ERR r/ClaudeAI         HTTPError: HTTP Error 404: Not Found
   ERR r/OpenAI           HTTPError: HTTP Error 429: Too Many Requests
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
 Итого: 270 материалов (свежих 270)
 Перевод на русский...
-  перевод: 14 новых строк
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: HTTPError: HTTP Error 429: Too Many Requests
-  перевод: 14 строк через запасную LLM
-  перевод (LLM): HTTPError: HTTP Error 404: Not Found
-  перевод: готово 9/14
+  перевод: 30 новых строк
+  перевод: готово 30/30
 Сводка (русская)...
-  pollinations: пунктов=5, обрезано, повтор
-  pollinations: пунктов=5, обрезано, повтор
-  pollinations: пунктов=5, обрезано, повтор
-  digest: fallback
+  digest ok: бесплатная LLM · Pollinations (ru=0.92)
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
