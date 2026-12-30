@@ -12,12 +12,12 @@ Fetching feeds...
   ok  Mistral AI          12 items
   ok  arXiv cs.AI          0 items
   ERR r/LocalLLaMA       HTTPError: HTTP Error 404: Not Found
-  ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
+  ok  Hacker News AI      15 items
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
   ok  BAIR Berkeley        4 items
-  ok  Провод               2 items
+  ok  Провод               5 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
   ok  GPT News            10 items
@@ -33,10 +33,10 @@ Fetching feeds...
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 268 материалов (свежих 268)
+Итого: 280 материалов (свежих 280)
 Перевод на русский...
-  перевод: 31 новых строк
-  перевод: готово 31/31
+  перевод: 39 новых строк
+  перевод: готово 39/39
 Сводка (русская)...
-  digest ok: бесплатная LLM · Pollinations (ru=0.79)
+  digest ok: бесплатная LLM · Pollinations (ru=0.91)
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
