@@ -12,7 +12,7 @@ Fetching feeds...
   ok  Mistral AI          12 items
   ok  arXiv cs.AI          0 items
   ERR r/LocalLLaMA       HTTPError: HTTP Error 429: Too Many Requests
-  ERR Hacker News AI     HTTPError: HTTP Error 502: Bad Gateway
+  ok  Hacker News AI      15 items
   ok  NVIDIA              12 items
   ok  Ars Technica AI     12 items
   ok  MarkTechPost        10 items
@@ -20,12 +20,12 @@ Fetching feeds...
   ok  Провод               4 items
   ok  Мальцев просто      15 items
   ok  Нейросети           15 items
-  ok  GPT News            11 items
+  ok  GPT News            14 items
   ok  Сиолошная           12 items
   ok  эйай ньюз           12 items
   ok  Data Secrets        15 items
   ok  Denis Sexy IT       10 items
-  ok  gonzo-обзоры ML      8 items
+  ok  gonzo-обзоры ML      7 items
   ok  The Decoder         10 items
   ok  TLDR AI             10 items
   ERR r/ClaudeAI         HTTPError: HTTP Error 429: Too Many Requests
@@ -33,10 +33,10 @@ Fetching feeds...
   ok  Ollama релизы        4 items
   ok  vLLM релизы          4 items
   ok  ComfyUI релизы       4 items
-Итого: 265 материалов (свежих 265)
+Итого: 278 материалов (свежих 278)
 Перевод на русский...
-  перевод: 16 новых строк
-  перевод: готово 16/16
+  перевод: 34 новых строк
+  перевод: готово 34/34
 Сводка (русская)...
-  digest ok: бесплатная LLM · Pollinations (ru=0.95)
+  digest ok: бесплатная LLM · Pollinations (ru=0.97)
 Готово: /home/runner/work/ai-radar/ai-radar/index.html
